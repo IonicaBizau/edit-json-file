@@ -5,7 +5,6 @@ You can see below the API reference of this module.
 ### `JsonEditor(path, options)`
 
 #### Params
-
 - **String** `path`: The path to the JSON file.
 - **Object** `options`: An object containing the following fields:
  - `stringify_width` (Number): The JSON stringify indent width (default: `2`).
@@ -21,7 +20,6 @@ You can see below the API reference of this module.
 Set a value in a specific path.
 
 #### Params
-
 - **String** `path`: The object path.
 - **Anything** `value`: The value.
 - **Object** `options`: The options for set-value (applied only when {ignore_dots} file option is false)
@@ -33,7 +31,6 @@ Set a value in a specific path.
 Get a value in a specific path.
 
 #### Params
-
 - **String** `path`:
 
 #### Return
@@ -43,7 +40,6 @@ Get a value in a specific path.
 Remove a path from a JSON object.
 
 #### Params
-
 - **String** `path`: The object path.
 
 #### Return
@@ -54,7 +50,6 @@ Appends a value/object to a specific path.
 If the path is empty it wil create a list.
 
 #### Params
-
 - **String** `path`: The object path.
 - **Anything** `value`: The value.
 
@@ -65,7 +60,6 @@ If the path is empty it wil create a list.
 Pop an array from a specific path.
 
 #### Params
-
 - **String** `path`: The object path.
 
 #### Return
@@ -75,7 +69,6 @@ Pop an array from a specific path.
 Read the JSON file.
 
 #### Params
-
 - **Function** `cb`: An optional callback function which will turn the function into an asynchronous one.
 
 #### Return
@@ -86,7 +79,6 @@ write
 Write the JSON file.
 
 #### Params
-
 - **String** `The`: file content.
 - **Function** `cb`: An optional callback function which will turn the function into an asynchronous one.
 
@@ -97,7 +89,6 @@ Write the JSON file.
 Empty the JSON file content.
 
 #### Params
-
 - **Function** `cb`: The callback function.
 
 ### `toString()`
@@ -110,7 +101,6 @@ Get the current data as string.
 Save the file back to disk.
 
 #### Params
-
 - **Function** `cb`: An optional callback function which will turn the function into an asynchronous one.
 
 #### Return
@@ -125,7 +115,6 @@ Save the file back to disk.
 Edit a json file.
 
 #### Params
-
 - **String** `path`: The path to the JSON file.
 - **Object** `options`: An object containing the following fields:
 
