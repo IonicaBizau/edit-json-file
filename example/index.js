@@ -32,8 +32,15 @@ console.log(file.get());
 //   ]
 // }
 
-//if you want to remove the last element from an array use pop 
+//You can also insert or remove elements at a specific position
+file.insert("classes", 1, "maths");
+file.remove("classes", 1);
+
+//if you want to remove the last element from an array use pop
 file.pop("classes")
+
+//Integer keys create arrays; escape them to use them as object keys
+file.set("messages.\\42.text", "Hello");
 
 // Save the data to the disk
 file.save();
